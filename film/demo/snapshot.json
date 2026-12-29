@@ -1,0 +1,163 @@
+{
+  "server": "slicer_studio",
+  "version": "2.1.0",
+  "transport": "stdio",
+  "codex": "connected",
+  "tool_count": 24,
+  "installed": [
+    "anycubic",
+    "bambu"
+  ],
+  "adapters": [
+    {
+      "available": true,
+      "version": "2.0.1.380",
+      "bridge_version": "1.2.0",
+      "transport": "stdio",
+      "adapter_tools": 21,
+      "physical_print": true,
+      "print_transport": "official_desktop",
+      "sender_available": true,
+      "background_print": true,
+      "cancel_print_supported": true,
+      "send_requirements": "官方中文个人模式、可远程打印的设备、已登录的 Windows 桌面会话、核对并确认单盘发送。",
+      "profiles": {
+        "machine": 39,
+        "process": 208,
+        "filament": 399
+      },
+      "brand": "anycubic",
+      "name": "Anycubic Slicer Next",
+      "default_background": true,
+      "idle_preflight": true
+    },
+    {
+      "available": true,
+      "version": "02.09.02.65",
+      "bridge_version": "1.0.0",
+      "transport": "stdio",
+      "adapter_tools": 23,
+      "physical_print": true,
+      "print_transport": "official_desktop",
+      "sender_available": true,
+      "background_print": true,
+      "cancel_print_supported": true,
+      "physical_tested": false,
+      "send_requirements": "官方简体中文界面、简体中文与英文 Windows OCR、可远程打印的设备、已登录的桌面会话、核对并确认单盘。实机发送和停止尚待验证。",
+      "profiles": {
+        "machine": 64,
+        "process": 265,
+        "filament": 2249
+      },
+      "brand": "bambu",
+      "name": "Bambu Studio",
+      "default_background": true,
+      "idle_preflight": true
+    }
+  ],
+  "available": true,
+  "background_only": true,
+  "jobs": [
+    {
+      "job_id": "20260101-120000-0000001000",
+      "action": "slice",
+      "state": "completed",
+      "created": "2026-01-01T12:00:09+08:00",
+      "inputs": [
+        "Spiral_Pen_Cup.stl"
+      ],
+      "settings": {
+        "layer_height": 0.2,
+        "wall_loops": 3,
+        "infill_percent": 15,
+        "support": false
+      },
+      "presets": {
+        "machine": "Bambu Lab H2D 0.4 nozzle",
+        "process": "0.20mm Standard @BBL H2D",
+        "filament": "Bambu PLA Basic @BBL H2D"
+      },
+      "plate_count": 1,
+      "total_weight_g": 54.68,
+      "total_seconds": 17904,
+      "plate_numbers": [
+        1
+      ],
+      "brand": "bambu"
+    },
+    {
+      "job_id": "20260101-120000-0000001001",
+      "action": "slice",
+      "state": "completed",
+      "created": "2026-01-01T12:00:08+08:00",
+      "inputs": [
+        "Spiral_Pen_Cup.stl"
+      ],
+      "settings": {
+        "layer_height": 0.2,
+        "wall_loops": 3,
+        "infill_percent": 15,
+        "support": false
+      },
+      "presets": {
+        "machine": "Anycubic Kobra 4 0.4 nozzle",
+        "process": "0.20mm Standard @Anycubic Kobra 4 0.4 nozzle",
+        "filament": "Anycubic PLA @Anycubic Kobra 4 0.4 nozzle"
+      },
+      "plate_count": 1,
+      "total_weight_g": 53.33,
+      "total_seconds": 13923,
+      "plate_numbers": [
+        1
+      ],
+      "brand": "anycubic"
+    },
+    {
+      "job_id": "20260101-120000-0000001002",
+      "action": "slice",
+      "state": "completed",
+      "created": "2026-01-01T12:00:07+08:00",
+      "inputs": [
+        "cube.stl"
+      ],
+      "settings": {},
+      "presets": {
+        "machine": "Bambu Lab H2D 0.4 nozzle",
+        "process": "0.20mm Standard @BBL H2D",
+        "filament": "Bambu PLA Basic @BBL H2D"
+      },
+      "plate_count": 1,
+      "total_weight_g": 1.02,
+      "total_seconds": 532,
+      "plate_numbers": [
+        1
+      ],
+      "brand": "bambu"
+    },
+    {
+      "job_id": "20260101-120000-0000001003",
+      "action": "slice",
+      "state": "completed",
+      "created": "2026-01-01T12:00:06+08:00",
+      "inputs": [
+        "cube.stl"
+      ],
+      "settings": {},
+      "presets": {
+        "machine": "Anycubic Kobra 4 0.4 nozzle",
+        "process": "0.20mm Standard @Anycubic Kobra 4 0.4 nozzle",
+        "filament": "Anycubic PLA @Anycubic Kobra 4 0.4 nozzle"
+      },
+      "plate_count": 1,
+      "total_weight_g": 0.96,
+      "total_seconds": 349,
+      "plate_numbers": [
+        1
+      ],
+      "brand": "anycubic"
+    }
+  ],
+  "jobs_unavailable": [],
+  "requests": [],
+  "requests_unavailable": []
+}

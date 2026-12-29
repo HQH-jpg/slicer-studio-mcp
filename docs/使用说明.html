@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>切片 MCP 2.1 · 使用说明</title>
+<style>
+*{box-sizing:border-box}html{background:#eff4fb;color:#1a334f;font:16px/1.75 "Segoe UI","Microsoft YaHei UI",sans-serif}
+body{max-width:1020px;margin:34px auto;padding:0 22px}header,section,nav{margin-bottom:20px;padding:28px 36px;background:#fff;border-radius:18px;border:1px solid #dee7f4}
+header{background:linear-gradient(125deg,#112741 20%,#15429a);color:#fff;position:relative;overflow:hidden;padding:40px}
+header:after{content:"";width:130px;height:130px;border-radius:26px;background:#67ebd1;position:absolute;right:86px;top:10px;transform:scaleY(.58) rotate(45deg);box-shadow:29px 29px #77afff,58px 58px #3783fa;opacity:.94}
+header p{margin:7px 0 0;max-width:72%;color:#dceaff}header small{color:#7ff3d9;font-weight:bold;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;padding:16px 36px}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:36px}h2{font-size:22px}h3{font-size:17px}
+a{color:#205ad3;font-weight:600;text-decoration:none}a:hover{text-decoration:underline}
+ol,ul{margin:8px 0 0;padding-left:1.5em}li{margin:6px 0}li::marker{color:#245ede;font-weight:bold}
+code{font: .91em/1.5 Consolas,monospace;color:#144baf;background:#eef4ff;padding:3px 6px;border-radius:5px;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.box{background:#f0f5ff;border-radius:14px;padding:20px}.teal{background:#e6faf4}aside{border-left:4px solid #0d957a;background:#ecfbf6;padding:12px 18px;margin:14px 0 0}
+footer{color:#57708e;font-size:14px;margin:20px 6px 40px}
+@media(max-width:720px){body{margin:14px auto;padding:0 10px}.grid{grid-template-columns:1fr}header,section,nav{padding:20px}header:after{display:none}header p{max-width:none}}
+@media print{body{margin:0}section,header{break-inside:avoid}html,header,header p,header small{color:#172f4b;background:white}header:after{display:none}}
+</style>
+<header><small>SLICER STUDIO　 /　 WINDOWS x64</small><h1>切片 MCP 2.1</h1>
+<p>一次接入，按品牌切片。在本机查看盘面、用料和时间，授权后再用官方客户端后台发送。</p></header>
+<nav><a href="给AI的操作指南.md">给 AI 的操作指南 ↗</a><a href="打印项目管理.md">打印项目管理 ↗</a><a href="模板/打印项目台账模板.md">打印项目台账模板 ↗</a></nav>
+<section><h2>第一次使用</h2>
+<ol><li>在 Windows 10 或 11 上安装所需的官方切片器。安装本工具时勾选一个或两个品牌。系统需有 .NET Framework 4.8，运行时无需另装 Python。</li>
+<li>在“切片 MCP 工作台”检查识别状态。若未识别，在“接入设置”选择官方主程序。启用 Codex 接入，或为其他支持 stdio 的客户端复制 JSON 配置。</li>
+<li>在新会话中使用统一服务 <code>slicer_studio</code>。工作台的“复制 AI 指令”会带上本机指南路径和只读检查要求。工具未更新时重启相应客户端。</li>
+<li>先用已保存的 STL、OBJ 或 3MF 做离线切片。单击任务查看原始盘面、机型和预估值。工作台只显示最近 50 条本地记录。任务详情及完整工程留在相应品牌目录中。</li></ol>
+<aside>试试这条指令　「请检查本机切片器，用我指定的模型和机型切一盘，给出盘面、层数、耗材克重和时间。到预览为止，不发机。」</aside>
+</section>
+<section><h2>两套切片器，共用一个服务</h2><div class="grid">
+<div class="box"><h3>Anycubic Slicer Next</h3><p><code>brand = anycubic</code></p>中文个人模式，单盘 G-code。使用 ACE 时按实际料槽核对。无需农场版。</div>
+<div class="box teal"><h3>Bambu Studio</h3><p><code>brand = bambu</code></p>简体中文界面与 Windows 中英文文字识别，优先使用官方单盘 .gcode.3mf。核对 AMS 标签和喷嘴侧别。</div>
+</div><p style="margin-top:14px">双选提供 24 个工具。更换品牌时从原模型重新切片。保留多色工程请先让 AI 检查机型和配色，再选用 <code>keep_project</code>。</p></section>
+<section><h2>静默发送与取消</h2>
+<p>两边都通过当前登录会话中的隔离桌面操作官方客户端。请保持电脑唤醒、Windows 会话及 MCP 客户端运行、官方账号已登录。首次加载可能需要几分钟。仅安装后台组件无法证明设备在线。</p>
+<ul><li>按单盘准备后台预览，核对完整设备名、机型、喷嘴、打印板、清盘与进料。授权只对指定盘次生效。忙碌、界面阻断或状态不明时停下，不接管前台。</li>
+<li>官方客户端已受理和设备已开打要分别核实。断线或结果不明时用原品牌和请求号查单，不能自动重发。</li>
+<li>取消只针对已匹配的原设备和活动任务。收到已验证的停止回执后再记作停止。关闭预览无法停机。测试发完即停仍可能先预热或运动。</li></ul></section>
+<section><h2>明早八点收菜，最晚几点开打？</h2><p>把取件时间告诉 Codex。通过 <code>plan_pickup</code>，AI 能按台账扣除已验收和正在生产的数量，按各机的切片时长倒排，留出缓冲、冷却和换盘时间。机器来不及时会列出预计迟到多少分钟。</p><p>打开“项目资料”新建台账，记录每盘的设备、材料、回执和验收结果。排期只计算时间，不会预约开机或自动取件。</p></section>
+<section><h2>拓竹双喷嘴核对</h2>
+<p>H2C 的 Ext 表示外挂。灰色菜单项可能已被选中。左外挂 PA 的材料卡只能识别材料大类。遇到高温关门及左喷软化提示，先按官方提示核查。须在 120 秒内核实门已关、左喷已装好同卷 PA、换料已结束，且用户明确接受本盘软化风险，方可继续。其他退料提示仍会拦截。</p>
+<p>后台预览意外退出，先查原单、设备和任务历史。只有确认从未尝试提交，才可用同一编号恢复预览。恢复后须重新核对，程序不会自动发送。已手动提交或回执不明时切勿重发。</p>
+<p>H2D 的光面 PEI 打印板与高温打印板可对应同一个 High Temp Plate 枚举。纹理板仍独立核对。PETG-CF 在 AMS-A 弯管处易断的单项授权不适用于任何其他警告。完成页需要额外的设备空闲证据，100% 进度不能说明平台已清空。</p></section>
+<section><h2>已有安装与恢复</h2>
+<p>重新运行安装包可以补装组件。引擎按版本存放，运行中的旧会话可继续使用原版本。请在安装完成后新建 Codex 会话。取消勾选不会移除已装品牌。选中 Codex 接入时，标准旧接入条目会以可还原的注释保留，配置变更时在原目录备份。遇到同名自定义配置会保留原文件，请在“接入设置”核对。</p>
+<p>“恢复原接入”可撤销本工具管理的统一配置并恢复保留的旧条目。卸载时也会尝试恢复，已手动修改的配置不会被强制改写。旧版独立程序需保留才能使用原接入。切片结果和发送历史按品牌保留。</p>
+<p>从“项目资料”新建台账，另存到项目目录。台账由你或有文件权限的 AI 维护，不能代替实时设备查询。</p></section>
+<footer>切片 MCP 工作台　·　2.1.1　·　本地第三方接入工具。安装包不包含官方切片器、账号或登录数据。</footer>
+</html>

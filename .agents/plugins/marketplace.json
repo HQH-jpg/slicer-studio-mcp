@@ -1,0 +1,17 @@
+{
+  "name": "slicer-tools",
+  "plugins": [
+    {
+      "name": "slicer-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/slicer-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

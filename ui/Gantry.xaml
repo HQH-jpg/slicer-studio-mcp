@@ -1,0 +1,38 @@
+<Canvas xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Width="186" Height="154">
+ <Ellipse Fill="#DDEBFF" Width="155" Height="31" Canvas.Left="14" Canvas.Top="117"/>
+ <Path Fill="#C0D9FF" Data="M14 119L92 92 173 114 96 148Z"/>
+ <Path Fill="#34589D" Data="M23 114L99 134 99 145 23 124Z"/>
+ <Path Fill="#244586" Data="M99 134L163 109 163 119 99 145Z"/>
+ <Path Fill="#BDD7FF" Data="M23 114L87 91 163 109 99 134Z"/>
+ <Path Fill="#83AAEA" Data="M38 113L91 94 143 106 92 126Z"/>
+ <Path Fill="#4973B2" Data="M51 110L96 94 102 95 56 112Z M83 118L128 101 134 102 89 120Z"/>
+ <Path Fill="#233C74" Data="M36 32L43 34 43 109 36 107Z M116 50L124 52 124 128 116 126Z"/>
+ <Path Fill="#688CC9" Data="M43 34L50 32 50 106 43 109Z M124 52L132 49 132 125 124 128Z"/>
+ <Path Data="M38 36V104 M118 57V122" Stroke="#699BE1" StrokeThickness="1.55"/>
+ <Path Data="M36 30L44 27 132 47 124 50Z" Fill="#BCD9FF"/>
+ <Path Data="M36 30L124 50 124 59 36 39Z" Fill="#276AEA"/>
+ <Path Data="M124 50L132 47 132 56 124 59Z" Fill="#14439A"/>
+ <Path Data="M81 37C80 14 105 9 117 23C125 32 120 53 105 58" Stroke="#3462AB" StrokeThickness="2.3"/>
+ <Path Fill="#356DDE" Data="M65 99L127 78 154 85 91 108Z"/>
+ <Path Fill="#214588" Data="M32 99L94 115 148 93 148 98 94 120 32 104Z"/>
+ <Path Data="M32 99L85 80 148 93 94 115Z">
+  <Path.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#9CC7FF" Offset="0"/><GradientStop Color="#4078E9" Offset="1"/></LinearGradientBrush></Path.Fill>
+ </Path>
+ <Path Data="M47 99L86 84 134 94 94 111Z M61 94L109 105 M74 89L122 100 M63 103L102 87 M79 107L118 90" Stroke="#BAD9FF" StrokeThickness="0.75"/>
+ <Path Data="M74 84L91 77 108 81 91 89Z" Fill="#B4FFF5"/>
+ <Path Data="M74 84L91 89 91 104 74 99Z" Fill="#40E1C2"/>
+ <Path Data="M91 89L108 81 108 96 91 104Z" Fill="#049F99"/>
+ <Path Data="M34 56L43 53 135 74 126 78Z" Fill="#B1CEFC"/>
+ <Path Data="M34 56L126 78 126 86 34 64Z" Fill="#345491"/>
+ <Path Data="M126 78L135 74 135 82 126 86Z" Fill="#204483"/>
+ <Path Data="M77 76L99 81 99 85 77 80Z" Fill="#162E61"/>
+ <Path Data="M85 81L92 83 88 87Z" Fill="#FFB647"/>
+ <Path Data="M74 57L84 53 108 58 98 63Z" Fill="#F7FBFF"/>
+ <Path Data="M74 57L98 63 98 83 74 77Z" Fill="#DEEAFD"/>
+ <Path Data="M98 63L108 58 108 78 98 83Z" Fill="#80A8ED"/>
+ <Ellipse Width="12" Height="12" Canvas.Left="80" Canvas.Top="64" Fill="#346DD7"/>
+ <Ellipse Width="6" Height="6" Canvas.Left="83" Canvas.Top="67" Fill="#153875"/>
+ <Path Data="M138 107L155 101 162 108 144 116Z" Fill="#153875"/>
+ <Path Data="M141 107L154 103 158 107 145 113Z" Fill="#82F8E7"/>
+ <Path Data="M30 119L48 124 M51 125L55 126" Stroke="#80B7F9" StrokeThickness="2"/>
+</Canvas>

@@ -1,0 +1,40 @@
+{
+  "protocol": "2025-11-25",
+  "tools": 24,
+  "adapters": [
+    {
+      "brand": "anycubic",
+      "machine": "Anycubic Kobra 4 0.4 nozzle",
+      "version": "2.0.1.380",
+      "presets": {
+        "machine": 39,
+        "process": 208,
+        "filament": 399
+      },
+      "layers": 420,
+      "weight_g": 53.33,
+      "seconds": 13923,
+      "filament": "Anycubic PLA @Anycubic Kobra 4 0.4 nozzle",
+      "type": ".gcode",
+      "png": true,
+      "sent_to_printer": false
+    },
+    {
+      "brand": "bambu",
+      "machine": "Bambu Lab H2D 0.4 nozzle",
+      "version": "02.09.02.65",
+      "presets": {
+        "machine": 64,
+        "process": 265,
+        "filament": 2249
+      },
+      "layers": 420,
+      "weight_g": 54.68,
+      "seconds": 17904,
+      "filament": "Bambu PLA Basic @BBL H2D",
+      "type": ".gcode.3mf",
+      "png": true,
+      "sent_to_printer": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "project": "十二个笔筒",
+  "pickup_at": "2026-12-30T08:00:00+08:00",
+  "as_of": "2026-12-29T19:30:00+08:00",
+  "margin_minutes": 20,
+  "cooldown_minutes": 10,
+  "turnover_minutes": 10,
+  "counts": [
+    {
+      "name": "笔筒",
+      "required": 12,
+      "accepted": 10,
+      "pending": 0,
+      "remaining": 2,
+      "planned": 2,
+      "unplanned": 0
+    }
+  ],
+  "schedule": [
+    {
+      "run": "01",
+      "brand": "bambu",
+      "printer": "H2D",
+      "seconds": 17904,
+      "makes": {
+        "笔筒": 1
+      },
+      "duration_source": "estimate",
+      "start_at": "2026-12-30T02:31:00+08:00",
+      "projected_start_at": "2026-12-30T02:31:00+08:00",
+      "expected_finish": "2026-12-30T07:29:24+08:00",
+      "collect_by": "2026-12-30T08:00:00+08:00",
+      "forecast_collect_at": "2026-12-30T08:00:00+08:00",
+      "rounded_print_minutes": 299,
+      "manual_change_required": false,
+      "late_minutes": 0
+    },
+    {
+      "run": "02",
+      "brand": "anycubic",
+      "printer": "Kobra 4",
+      "seconds": 13923,
+      "makes": {
+        "笔筒": 1
+      },
+      "available_at": "2026-12-30T05:00:00+08:00",
+      "duration_source": "estimate",
+      "start_at": "2026-12-30T03:37:00+08:00",
+      "projected_start_at": "2026-12-30T05:00:00+08:00",
+      "expected_finish": "2026-12-30T08:52:03+08:00",
+      "collect_by": "2026-12-30T08:00:00+08:00",
+      "forecast_collect_at": "2026-12-30T09:23:00+08:00",
+      "rounded_print_minutes": 233,
+      "manual_change_required": false,
+      "late_minutes": 83
+    }
+  ],
+  "latest_collection_forecast": "2026-12-30T09:23:00+08:00",
+  "timing_possible": false,
+  "needs_recheck": false,
+  "feasible": false,
+  "submitted": false,
+  "automation_created": false,
+  "note": "按盘向上取整到分钟，时间为计划值。实际开打前仍需核实设备、进料、清盘与授权。同机换盘须人工清盘。待验件不计入合格数。"
+}

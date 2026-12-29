@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "slicer-studio",
+  "version": "2.1.1",
+  "description": "用官方切片器管理 3D 打印项目、核对盘次并按收菜时间倒排。",
+  "author": {
+    "name": "HQH-jpg",
+    "url": "https://github.com/HQH-jpg"
+  },
+  "homepage": "https://github.com/HQH-jpg/slicer-studio-mcp",
+  "repository": "https://github.com/HQH-jpg/slicer-studio-mcp",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "切片工作台",
+        "shortDescription": "管理双品牌打印项目，按取件时间倒排每一盘",
+        "longDescription": "在 Windows 上配合本机的切片 MCP 工作台使用。读取项目台账，核对在制与待验数量，用 Anycubic Slicer Next 和 Bambu Studio 的切片估时倒推最晚启动时间。可核对单盘预览，确认后再由官方客户端后台发送。需要自行安装相应官方切片器。",
+        "developerName": "HQH-jpg",
+        "category": "Productivity",
+        "capabilities": [
+          "项目台账",
+          "取件时间倒排",
+          "离线切片",
+          "核对后台发送和回执"
+        ],
+        "websiteURL": "https://github.com/HQH-jpg/slicer-studio-mcp",
+        "privacyPolicyURL": "https://github.com/HQH-jpg/slicer-studio-mcp/blob/main/PRIVACY.md",
+        "supportURL": "https://github.com/HQH-jpg/slicer-studio-mcp/issues",
+        "brandColor": "#235ED4",
+        "composerIcon": "./assets/layers.png",
+        "logo": "./assets/layers.png",
+        "defaultPrompt": [
+          "明早 8 点来收菜。请先对账，再告诉我每台最晚几点开打。只做计划。",
+          "查看本机已接入的切片器和可用机型，不操作打印机。",
+          "帮我按项目台账核对已验收、在制和待验数量，列出尚未安排的缺件。"
+        ]
+      }
+    }
+  }
+}
