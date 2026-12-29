@@ -1,6 +1,6 @@
 # Slicer Studio MCP · 切片工作台
 
-[下载 Windows x64 版](https://github.com/HQH-jpg/slicer-studio-mcp/releases/latest) · [B 站演示](https://www.bilibili.com/video/BV1o22uzREpd/) · [给 AI 的操作指南](docs/给AI的操作指南.md) · [打印项目管理](docs/打印项目管理.md) · [排期示例](examples/pickup) · [MIT 许可](LICENSE)
+[下载 Windows x64 版](https://github.com/HQH-jpg/slicer-studio-mcp/releases/latest) · [B 站横版演示](https://www.bilibili.com/video/BV1o22uzREpd/) · [抖音竖版演示](https://www.douyin.com/video/7724778329479351593) · [给 AI 的操作指南](docs/给AI的操作指南.md) · [打印项目管理](docs/打印项目管理.md) · [排期示例](examples/pickup) · [MIT 许可](LICENSE)
 
 > 明早 8 点来收菜。12 个笔筒验收了 10 个，H2D 和 Kobra 4 各打一件。帮我算算最晚几点开打，先别发机。
 
