@@ -58,6 +58,8 @@ def verify_files(dest, brands):
         if p.is_file():
             assert sha(p) == sha(dest / p.relative_to(ROOT / "docs"))
     assert sha(BUILD / "SlicerMCP.exe") == sha(dest / "SlicerMCP.exe")
+    for name in ("LICENSE", "PRIVACY.md", "THIRD_PARTY.md"):
+        assert (ROOT / name).is_file() and sha(ROOT / name) == sha(dest / name)
     assert not any(dest.glob("*.toml"))
     assert (
         not (dest / "SlicerNextMCP.exe").exists()

@@ -89,6 +89,9 @@ Source: "docs\使用说明.html"; DestDir: "{app}"; Flags: ignoreversion
 Source: "docs\给AI的操作指南.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "docs\打印项目管理.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "docs\模板\打印项目台账模板.md"; DestDir: "{app}\模板"; Flags: ignoreversion
+Source: "LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "PRIVACY.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "THIRD_PARTY.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "vendor\translation-LICENSE.txt"; DestDir: "{app}\第三方许可"; Flags: ignoreversion
 #include "build\payload-files.iss"
 

@@ -16,6 +16,7 @@ def test_marketplace_points_to_skill_only_for_installer_users():
     assert plugin.resolve() == ROOT / "plugins/slicer-studio"
     manifest = json.loads((plugin / "plugin.json").read_bytes())
     assert manifest["name"] == entry["name"] == "slicer-studio"
+    assert (plugin / "LICENSE").read_bytes() == (ROOT / "LICENSE").read_bytes()
     assert not (plugin / "mcp.json").exists()
     skill = plugin / "skills/print-project"
     assert "plan_pickup" in (skill / "SKILL.md").read_text("utf8")

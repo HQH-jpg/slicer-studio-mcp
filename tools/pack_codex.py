@@ -90,9 +90,10 @@ def main():
     for name in ["BambuStudioDesktop.exe", "SlicerNextDesktop.exe"]:
         copy_file(BUILD / "desktop" / name, engine / name)
     copy_payload(BUILD / "notices", plugin / "notices")
-    for name in ["LICENSE", "PRIVACY.md", "THIRD_PARTY.md"]:
-        if (ROOT / name).is_file():
-            copy_file(ROOT / name, plugin / name)
+    if (plugin / "LICENSE").read_bytes() != (ROOT / "LICENSE").read_bytes():
+        raise ValueError("Marketplace license differs from project license")
+    for name in ["PRIVACY.md", "THIRD_PARTY.md"]:
+        copy_file(ROOT / name, plugin / name)
     ui = manifest["extensions"]["com.openai"]["interface"]
     ui["longDescription"] = (
         "Windows x64 桌面插件，自带双品牌本地 MCP 服务，需另装对应官方切片器。"
