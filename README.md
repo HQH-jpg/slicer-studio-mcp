@@ -1,6 +1,6 @@
 # Slicer Studio MCP · 切片工作台
 
-[下载 Windows x64 版](https://github.com/HQH-jpg/slicer-studio-mcp/releases/latest) · [给 AI 的操作指南](docs/给AI的操作指南.md) · [打印项目管理](docs/打印项目管理.md) · [排期示例](examples/pickup) · [数据与隐私](PRIVACY.md)
+[下载 Windows x64 版](https://github.com/HQH-jpg/slicer-studio-mcp/releases/latest) · [B 站演示](https://www.bilibili.com/video/BV1o22uzREpd/) · [给 AI 的操作指南](docs/给AI的操作指南.md) · [打印项目管理](docs/打印项目管理.md) · [排期示例](examples/pickup) · [MIT 许可](LICENSE)
 
 > 明早 8 点来收菜。12 个笔筒验收了 10 个，H2D 和 Kobra 4 各打一件。帮我算算最晚几点开打，先别发机。
 
@@ -105,6 +105,8 @@ $python = (Resolve-Path -LiteralPath '.\.testenv\Scripts\python.exe').Path
 ```
 
 ## 分发边界
+
+本仓库自有的程序代码和配套文档（包括 v2.1.1 首发内容）使用 [MIT 许可](LICENSE)。可修改、再分发和商用，请保留版权及许可声明。第三方组件按各自许可使用。
 
 本源码包不包含官方切片器、个人配置、登录数据、用户任务、打印机标识或可直接发机的生产文件。文档中的示例不授予实际操作授权。随安装包附带相关第三方组件的许可文件。
 
